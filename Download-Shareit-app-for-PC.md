@@ -1,0 +1,1 @@
+http://www.techxplor.com/app/download-shareit-for-pc-windows-7-8-mac-free/
